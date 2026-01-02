@@ -4,7 +4,7 @@ compatibility_date = "2024-01-01"
 
 [vars]
 BOT_TOKEN = "8263420736:AAEWoSPMBl2cLjuDYq9XUAvFPe3pYV7W1Xo"
-SECRET_PATH = "your-secret-path-here"  # Change this to random string
+SECRET_PATH = "ajhugugweuhjvijoofydtfuvbtdyyth"  # Change this to random string
 BASE_URL = "https://your-bot.your-account.workers.dev"  # Change to your worker URL
 
 [[kv_namespaces]]
